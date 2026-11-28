@@ -1,5 +1,7 @@
 # SecSweep
 
+> **Get the build:** [`SecSweep-1.0.0.zip`](../../releases/latest) — PowerShell 7 or 5.1, no install.
+
 Read-only security sweep for one Windows box. Twelve domains in a single pass, HTML and JSON out, nothing leaves the machine.
 
 I built it because antivirus answers "is this file a known virus" and I kept needing the other question: has anything on this machine been quietly changed. An orphaned Run entry pointing at a nonexistent file, a service loading its exe off the desktop, 3389 bound to every interface — AV reports none of that, and those are the things that matter after someone has been in.
